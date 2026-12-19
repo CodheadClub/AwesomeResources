@@ -32,3 +32,4 @@
 
 1. [Learn Electronics](https://www.youtube.com/channel/UCSRTiJhBE5GsP-1fCbpFRWg) (Youtube Channel).
 2. [Free Books on Robotics](https://github.com/StevenShiChina/books)
+3. [Will it beep?](https://www.blackravenai.com/apps/circuit-quest/breadboard-basics/beep/) - Predict which breadboard holes share a metal strip, then check with a virtual continuity tester.
