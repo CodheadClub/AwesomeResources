@@ -60,6 +60,7 @@ You can also [jump straight in with VS Code for Github](https://github.dev/Codhe
 6. [Shodan](https://www.shodan.io/)
 7. [The Things Network](https://www.thethingsnetwork.org/)
 8. [A list of publically available APIs](https://github.com/public-apis/public-apis)
+9. [Free Custom Domain Email](https://freecustomdomain.email/) - Free public beta for one existing domain, with up to 10 hosted mailboxes and 500 MB of shared storage. Webmail, IMAP, and SMTP are included.
 
 ## Software <a name="software"></a>
 
